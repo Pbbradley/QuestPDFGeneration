@@ -1,0 +1,28 @@
+﻿@page "/"
+@using PDFLibrary
+@using QuestPDF
+@using QuestPDF.Fluent
+
+@inject IJSRuntime JS
+@rendermode InteractiveServer
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+<button @onclick="Download">Download File</button>
+
+@code {
+    private async Task Download() { 
+        var model = new InvoiceDataSource().GetInvoiceById(1);
+        var document = new PDFTemplate().GenerateDocument(model);
+
+        var fileBytes = document.GeneratePdf();
+
+        using var stream = new MemoryStream(fileBytes);
+        var streamRef = new DotNetStreamReference(stream);
+        await JS.InvokeVoidAsync("downloadFileFromStream", $"invoice-{model.CompanyName}.pdf", streamRef);
+    }
+}
