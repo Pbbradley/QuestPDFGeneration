@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "pWLoqaYMM4w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alvin.DESKTOP-15NEORV\\source\\repos\\QuestPDFGeneration\\PDFAPI\\PDFAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alvin.DESKTOP-15NEORV\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.1\\microsoft.aspnetcore.openapi.9.0.1.nupkg.sha512",
+    "C:\\Users\\Alvin.DESKTOP-15NEORV\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Alvin.DESKTOP-15NEORV\\.nuget\\packages\\questpdf\\2025.5.0\\questpdf.2025.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
